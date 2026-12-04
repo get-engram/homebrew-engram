@@ -1,8 +1,8 @@
 class Engram < Formula
   desc "Persistent memory for AI agents — auto-captures and searches conversations"
   homepage "https://getengram.app"
-  url "https://registry.npmjs.org/@getengram/cli/-/cli-0.7.3.tgz"
-  sha256 "fa63b0ff6df5a7b3143de43f752b3e143679731f9c7091edbfdd18651d2ab7a6"
+  url "https://registry.npmjs.org/@getengram/cli/-/cli-0.7.4.tgz"
+  sha256 "4c3e95beb22704d1ee4fb02728fbbdebd43aa8fa58b7df4442a0d7c0aaf4ee64"
   license "BSL-1.1"
 
   # better-sqlite3's native part only loads in the Node major it was built
