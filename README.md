@@ -5,9 +5,10 @@ Persistent memory for AI agents. Auto-captures Claude Code conversations and mak
 ## Install
 
 ```bash
-brew tap get-engram/engram
-brew install engram
+brew install get-engram/engram/engram
 ```
+
+Use the full name. Homebrew's own catalog has a different project that is also called `engram`, and `brew install engram` installs that one. If you already have it, run `brew uninstall engram` first.
 
 ## Start the daemon
 
